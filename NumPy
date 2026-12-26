@@ -405,3 +405,16 @@ Special and miscellaneous
     28. nan_to_num
     29. bitwise_count
 ==================================================================================================
+Financial
+==================================================================================================
+     1. fv      # future value
+     2. pv      # present value
+     3. npv     # net present value
+     4. pmt     # loan payment
+     5. ppmt    # principal part of payment
+     6. ipmt    # interest part of payment
+     7. nper    # number of periods
+     8. rate    # interest rate
+     9. irr     # internal rate of return
+    10. mirr    # modified internal rate of return
+==================================================================================================
