@@ -1,0 +1,407 @@
+==================================================================================================
+Statistics
+==================================================================================================
+Order statistics
+     1. ptp
+     2. percentile
+     3. quantile
+     4. nanpercentile
+     5. nanquantile
+
+Averages and variances
+     6. mean
+     7. median
+     8. average
+     9. std
+    10. var
+    11. nanmean
+    12. nanmedian
+    13. nanstd
+    14. nanvar
+
+Correlation
+    15. corrcoef
+    16. correlate
+    17. cov
+
+Histograms
+    18. histogram
+    19. histogram2d
+    20. histogramdd
+    21. histogram_bin_edges
+    22. bincount
+    23. digitize
+==================================================================================================
+Probability
+==================================================================================================
+Discrete
+     1. binomial
+     2. geometric
+     3. hypergeometric
+     4. logseries
+     5. multinomial
+     6. multivariate_hypergeometric
+     7. negative_binomial
+     8. poisson
+     9. zipf
+
+Continuous
+    10. beta
+    11. chisquare
+    12. dirichlet
+    13. exponential
+    14. f
+    15. gamma
+    16. gumbel
+    17. laplace
+    18. logistic
+    19. lognormal
+    20. multivariate_normal
+    21. noncentral_chisquare
+    22. noncentral_f
+    23. normal
+    24. pareto
+    25. power
+    26. rayleigh
+    27. standard_cauchy
+    28. standard_exponential
+    29. standard_gamma
+    30. standard_normal
+    31. standard_t
+    32. triangular
+    33. uniform
+    34. vonmises
+    35. wald
+    36. weibull
+
+Random sampling and shuffling
+    37. integers
+    38. random
+    39. choice
+    40. bytes
+    41. shuffle
+    42. permutation
+    43. permuted
+==================================================================================================
+Arithmetics
+==================================================================================================
+Arithmetic operations
+     1. add
+     2. subtract
+     3. multiply
+     4. divide
+     5. true_divide
+     6. floor_divide
+     7. power
+     8. pow
+     9. float_power
+    10. mod
+    11. remainder
+    12. fmod
+    13. divmod
+    14. modf
+    15. positive
+    16. negative
+    17. reciprocal
+==================================================================================================
+Trigonometric
+==================================================================================================
+Trigonometric functions
+     1. sin
+     2. cos
+     3. tan
+     4. arcsin
+     5. asin
+     6. arccos
+     7. acos
+     8. arctan
+     9. atan
+    10. arctan2
+    11. atan2
+    12. hypot
+    13. degrees
+    14. radians
+    15. deg2rad
+    16. rad2deg
+    17. unwrap
+==================================================================================================
+Logarithmic
+==================================================================================================
+Logarithmic functions
+     1. log
+     2. log10
+     3. log2
+     4. log1p
+     5. logaddexp
+     6. logaddexp2
+==================================================================================================
+Exponential
+==================================================================================================
+Exponential functions
+     1. exp
+     2. expm1
+     3. exp2
+==================================================================================================
+Rounding
+==================================================================================================
+Rounding functions
+     1. round
+     2. around
+     3. rint
+     4. fix
+     5. floor
+     6. ceil
+     7. trunc
+==================================================================================================
+Aggregate
+==================================================================================================
+Aggregate functions
+     1. sum
+     2. prod
+     3. min
+     4. max
+     5. amin
+     6. amax
+     7. mean
+     8. median
+     9. average
+    10. std
+    11. var
+    12. ptp
+    13. cumsum
+    14. cumprod
+    15. argmin
+    16. argmax
+    17. nansum
+    18. nanprod
+    19. nanmin
+    20. nanmax
+    21. nanmean
+    22. nanmedian
+    23. nanstd
+    24. nanvar
+    25. nancumsum
+    26. nancumprod
+    27. nanargmin
+    28. nanargmax
+    29. all
+    30. any
+    31. count_nonzero
+==================================================================================================
+Hyperbolic
+==================================================================================================
+Hyperbolic functions
+     1. sinh
+     2. cosh
+     3. tanh
+     4. arcsinh
+     5. asinh
+     6. arccosh
+     7. acosh
+     8. arctanh
+     9. atanh
+==================================================================================================
+Complex number
+==================================================================================================
+Complex number functions
+     1. real
+     2. imag
+     3. conj
+     4. conjugate
+     5. angle
+     6. abs
+     7. absolute
+     8. real_if_close
+     9. sort_complex
+    10. iscomplex
+    11. iscomplexobj
+    12. isreal
+    13. isrealobj
+==================================================================================================
+Matrix
+==================================================================================================
+Matrix products
+     1. dot
+     2. vdot
+     3. inner
+     4. outer
+     5. matmul
+     6. matvec
+     7. vecmat
+     8. vecdot
+     9. tensordot
+    10. einsum
+    11. einsum_path
+    12. kron
+    13. cross
+    14. linalg.multi_dot
+    15. linalg.matrix_power
+
+Decompositions
+    16. linalg.cholesky
+    17. linalg.qr
+    18. linalg.svd
+    19. linalg.svdvals
+
+Eigenvalues
+    20. linalg.eig
+    21. linalg.eigh
+    22. linalg.eigvals
+    23. linalg.eigvalsh
+
+Norms and other values
+    24. linalg.norm
+    25. linalg.matrix_norm
+    26. linalg.vector_norm
+    27. linalg.cond
+    28. linalg.det
+    29. linalg.slogdet
+    30. linalg.matrix_rank
+    31. trace
+
+Solving and inverting
+    32. linalg.solve
+    33. linalg.tensorsolve
+    34. linalg.lstsq
+    35. linalg.inv
+    36. linalg.pinv
+    37. linalg.tensorinv
+
+Transpose and diagonal
+    38. transpose
+    39. matrix_transpose
+    40. diagonal
+    41. diag
+==================================================================================================
+Linear algebra
+==================================================================================================
+Products
+     1. multi_dot
+     2. matmul
+     3. matrix_power
+     4. tensordot
+     5. vecdot
+     6. outer
+     7. cross
+
+Decompositions
+     8. cholesky
+     9. qr
+    10. svd
+    11. svdvals
+
+Eigenvalues
+    12. eig
+    13. eigh
+    14. eigvals
+    15. eigvalsh
+
+Norms and other values
+    16. norm
+    17. matrix_norm
+    18. vector_norm
+    19. cond
+    20. det
+    21. slogdet
+    22. matrix_rank
+    23. trace
+
+Solving and inverting
+    24. solve
+    25. tensorsolve
+    26. lstsq
+    27. inv
+    28. pinv
+    29. tensorinv
+
+Transpose and diagonal
+    30. matrix_transpose
+    31. diagonal
+==================================================================================================
+Gepmetry
+==================================================================================================
+Distance and length
+     1. hypot
+     2. linalg.norm
+
+Angles
+     3. angle
+     4. arctan2
+     5. degrees
+     6. radians
+     7. deg2rad
+     8. rad2deg
+
+Vectors, area and volume
+     9. dot
+    10. cross
+    11. linalg.det
+
+Area under a curve
+    12. trapezoid
+==================================================================================================
+Optimization
+==================================================================================================
+Finding minimum and maximum
+     1. min
+     2. max
+     3. argmin
+     4. argmax
+     5. nanargmin
+     6. nanargmax
+
+Limiting values
+     7. clip
+     8. minimum
+     9. maximum
+
+Fitting and least squares
+    10. linalg.lstsq
+    11. polyfit
+
+Slope
+    12. gradient
+==================================================================================================
+Other math functions
+==================================================================================================
+Roots, powers and signs
+     1. sqrt
+     2. cbrt
+     3. square
+     4. fabs
+     5. sign
+     6. heaviside
+
+Comparing and limiting
+     7. maximum
+     8. minimum
+     9. fmax
+    10. fmin
+    11. clip
+
+Number theory
+    12. gcd
+    13. lcm
+
+Differences and integration
+    14. diff
+    15. ediff1d
+    16. gradient
+    17. trapezoid
+
+Floating point
+    18. signbit
+    19. copysign
+    20. frexp
+    21. ldexp
+    22. nextafter
+    23. spacing
+
+Special and miscellaneous
+    24. sinc
+    25. i0
+    26. convolve
+    27. interp
+    28. nan_to_num
+    29. bitwise_count
+==================================================================================================
